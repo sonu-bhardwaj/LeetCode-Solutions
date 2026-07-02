@@ -35,6 +35,7 @@ or any other problem title will quickly locate the corresponding solution file.
 | [0004-median-of-two-sorted-arrays](https://github.com/sonu-bhardwaj/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/sonu-bhardwaj/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/sonu-bhardwaj/LeetCode-Solutions/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/sonu-bhardwaj/LeetCode-Solutions/tree/master/0018-4sum) |
 ## Hash Table
 |  |
 | ------- |
@@ -52,6 +53,7 @@ or any other problem title will quickly locate the corresponding solution file.
 | ------- |
 | [0011-container-with-most-water](https://github.com/sonu-bhardwaj/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/sonu-bhardwaj/LeetCode-Solutions/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/sonu-bhardwaj/LeetCode-Solutions/tree/master/0018-4sum) |
 ## Greedy
 |  |
 | ------- |
@@ -60,4 +62,5 @@ or any other problem title will quickly locate the corresponding solution file.
 |  |
 | ------- |
 | [0015-3sum](https://github.com/sonu-bhardwaj/LeetCode-Solutions/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/sonu-bhardwaj/LeetCode-Solutions/tree/master/0018-4sum) |
 <!---LeetCode Topics End-->
