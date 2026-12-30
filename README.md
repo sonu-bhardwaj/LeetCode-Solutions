@@ -39,6 +39,7 @@ or any other problem title will quickly locate the corresponding solution file.
 | [0018-4sum](https://github.com/sonu-bhardwaj/LeetCode-Solutions/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sonu-bhardwaj/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/sonu-bhardwaj/LeetCode-Solutions/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/sonu-bhardwaj/LeetCode-Solutions/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/sonu-bhardwaj/LeetCode-Solutions/tree/master/0035-search-insert-position) |
 ## Hash Table
 |  |
@@ -62,6 +63,7 @@ or any other problem title will quickly locate the corresponding solution file.
 | [0018-4sum](https://github.com/sonu-bhardwaj/LeetCode-Solutions/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sonu-bhardwaj/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/sonu-bhardwaj/LeetCode-Solutions/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/sonu-bhardwaj/LeetCode-Solutions/tree/master/0031-next-permutation) |
 ## Greedy
 |  |
 | ------- |
